@@ -1,6 +1,6 @@
 # Vector Addition
 
-**EASY**
+**Difficulty:** Easy
 
 Perform element-wise addition of two vectors:
 
@@ -18,16 +18,17 @@ $$
 
 ## Test Case Sizes
 
-- n = 2^20
-- n = 2^22
-- n = 2^23
-- n = 2^25
-- n = 2^26
-- n = 2^29
-- n = 2^30
+- $N = 2^{20}$
+- $N = 2^{22}$
+- $N = 2^{23}$
+- $N = 2^{25}$
+- $N = 2^{26}$
+- $N = 2^{29}$
+- $N = 2^{30}$
 
-## Expected code
-```
+## Expected Code
+
+```cpp
 #include <cuda_runtime.h>
 
 // Note: d_input1, d_input2, d_output are device pointers

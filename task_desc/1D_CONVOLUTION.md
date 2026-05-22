@@ -6,15 +6,15 @@ Perform 1D convolution between an input signal and a kernel with zero padding an
 
 Let:
 
-[
+$$
 r = \frac{K - 1}{2}
-]
+$$
 
 Out-of-bounds accesses to `A` are treated as zero.
 
-[
+$$
 C[i] = \sum_{j=0}^{K-1} A[i + j - r] \cdot B[j]
-]
+$$
 
 The convolution operation slides the kernel over the input signal, computing the sum of element-wise multiplications at each position. Zero padding is used at the boundaries.
 
@@ -50,8 +50,9 @@ torch.nn.functional.conv1d(..., padding=K//2)
 * `N = 131072`, `K = 8191`
 * `N = 524288`, `K = 8191`
 
-## Expected code
-```
+## Expected Code
+
+```cpp
 #include <cuda_runtime.h>
 
 // Note: A, B, C are device pointers
